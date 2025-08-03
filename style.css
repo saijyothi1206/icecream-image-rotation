@@ -1,0 +1,41 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+div {
+    border-radius: 20px;
+}
+
+#parent {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    height: 100vh;
+    width: 200vw;
+    gap: 30px; 
+}
+
+#parent > div {
+    position: relative;
+    width: 250px;
+    height: 400px;
+    transform: rotate(45deg);
+    transition: transform 0.5s, z-index 0.3s;
+    overflow: hidden;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.3);
+}
+
+#parent > div:hover {
+    z-index: 2;
+    transform: rotate(0deg);
+}
+
+/* Consistent image styling */
+#parent img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 20px;
+}
